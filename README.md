@@ -73,3 +73,4 @@ Set `SECRET_KEY`, `DATABASE_URL`, and `ADMIN_TOKEN` as environment variables in 
 The uploaded notebook did not contain the original `customer_churn_data.csv` or a serialized fitted `.joblib` model. The app retrains the tuned KNN from `customer_churn_data.csv` on startup if no valid cache is found; make sure that CSV is present beside `app.py`. `model_cache.joblib` is gitignored since its cache key (file size + mtime) is invalidated by most fresh checkouts anyway, so committing it doesn't save a retrain in practice.
 
 The existing HTML uses Tailwind CDN and Google-hosted fonts, which requires the deployed environment to have outbound internet access (Render's default is fine). For a fully offline frontend, bundle Tailwind CSS/fonts into `static/` and replace those CDN references with local files.
+# 2026-webdev-churnguardai
